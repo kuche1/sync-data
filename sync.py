@@ -138,6 +138,8 @@ def handle_hosts(config_toml_parent: Path, config: dict) -> None:
 
         for line in data:
             if line.count(" ") != 1:
+                # TODO: this is a valid line
+                # ::1 localhost localhost.localdomain localhost6 localhost6.localdomain6
                 warnings.warn("parse failure")
                 continue
 
